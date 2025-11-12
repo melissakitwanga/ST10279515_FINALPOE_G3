@@ -1,4 +1,4 @@
-# ST10279515_PART1 Municipal Services
+# ST10279515_FINALPOE_G3 Municipal Services
 
 # Description:
 ------------
@@ -82,5 +82,6 @@ User interactions dynamically update recommendations and personalization feature
 All data structures work in concert to provide efficient and intelligent municipal service management.
 
 This application serves as a comprehensive demonstration of data structure implementation in a practical municipal services context, providing citizens with an efficient platform for engaging with local government services.
+
 
 
